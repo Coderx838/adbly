@@ -1,0 +1,6 @@
+tools/
+.cache/
+__pycache__/
+*.pyc
+adbly_devices.json
+adbly_devices.json.tmp
